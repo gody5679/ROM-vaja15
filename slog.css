@@ -1,0 +1,111 @@
+:root {
+  --moder: #0057B8;
+  --rumen: #FFD700;
+  --temno: #222222;
+  --belo: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Lexend", Arial, sans-serif;
+  color: var(--temno);
+  background: var(--belo);
+}
+
+.glava {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px 8%;
+  background: var(--moder);
+  color: var(--belo);
+}
+
+.znak {
+  color: var(--belo);
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.meni a {
+  color: var(--belo);
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 0.9rem;
+}
+
+.meni a.trenutna {
+  border-bottom: 2px solid var(--rumen);
+}
+
+.pas {
+  padding: 60px 8%;
+}
+
+.pas-moder {
+  background: var(--moder);
+  color: var(--belo);
+}
+
+.pas-rumen {
+  background: var(--rumen);
+}
+
+h1, h2 {
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 5vw, 3.4rem);
+  margin-bottom: 24px;
+}
+
+.uvod {
+  max-width: 600px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.trak {
+  background: var(--belo);
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 6px 0;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.gumb {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid var(--temno);
+  border-radius: 40px;
+  color: var(--temno);
+  text-decoration: none;
+}
+
+.gumb:hover {
+  background: var(--temno);
+  color: var(--rumen);
+}
+
+.noga {
+  padding: 30px 8%;
+  font-size: 0.85rem;
+  text-align: center;
+}
