@@ -90,6 +90,20 @@ h2 {
   font-weight: 500;
 }
 
+.trak p {
+  display: inline-block;
+  animation: trak 30s linear infinite;
+}
+
+.trak span {
+  padding-right: 8px;
+}
+
+@keyframes trak {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
 .gumb {
   display: inline-block;
   padding: 14px 28px;
@@ -108,4 +122,25 @@ h2 {
   padding: 30px 8%;
   font-size: 0.85rem;
   text-align: center;
+}
+
+@media (max-width: 600px) {
+  .glava {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .meni {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .meni a {
+    margin-left: 0;
+  }
+
+  .pas {
+    padding: 40px 6%;
+  }
 }
