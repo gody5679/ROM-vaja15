@@ -104,6 +104,13 @@ h2 {
   to { transform: translateX(-50%); }
 }
 
+.besedilo p {
+  max-width: 720px;
+  font-weight: 300;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
 .gumb {
   display: inline-block;
   padding: 14px 28px;
