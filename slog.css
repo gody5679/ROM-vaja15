@@ -111,6 +111,49 @@ h2 {
   margin-bottom: 18px;
 }
 
+.izbire {
+  display: flex;
+  gap: 24px;
+}
+
+.izbira {
+  flex: 1;
+  padding: 32px 28px;
+  border-radius: 12px;
+}
+
+.izbira-modra {
+  background: var(--moder);
+  color: var(--belo);
+}
+
+.izbira-rumena {
+  background: var(--rumen);
+}
+
+.izbira-crtkana {
+  border: 1px dashed var(--temno);
+}
+
+.oznaka {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.izbira h3 {
+  font-weight: 400;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.izbira p {
+  font-weight: 300;
+  line-height: 1.6;
+}
+
 .gumb {
   display: inline-block;
   padding: 14px 28px;
@@ -149,5 +192,9 @@ h2 {
 
   .pas {
     padding: 40px 6%;
+  }
+
+  .izbire {
+    flex-direction: column;
   }
 }
