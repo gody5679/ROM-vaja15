@@ -376,6 +376,11 @@ h2 {
     flex-direction: column;
   }
 
+  .izbira h3 {
+    font-size: 1.1rem;
+    overflow-wrap: break-word;
+  }
+
   .podatki {
     gap: 8px;
   }
