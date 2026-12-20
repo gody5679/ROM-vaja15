@@ -154,6 +154,41 @@ h2 {
   line-height: 1.6;
 }
 
+.obrazec {
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+}
+
+.obrazec label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.obrazec input,
+.obrazec textarea {
+  font: inherit;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px dashed var(--temno);
+  border-radius: 8px;
+  background: transparent;
+}
+
+.obrazec input:focus,
+.obrazec textarea:focus {
+  outline: 2px solid var(--moder);
+}
+
+.obrazec .gumb {
+  align-self: flex-start;
+  font: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
 .gumb {
   display: inline-block;
   padding: 14px 28px;
