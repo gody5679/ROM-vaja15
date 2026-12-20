@@ -3,6 +3,7 @@
   --rumen: #FFD700;
   --temno: #222222;
   --belo: #ffffff;
+  --naslovna: "Lexend Exa", "Lexend", Arial, sans-serif;
 }
 
 * {
@@ -42,8 +43,26 @@ body {
   font-size: 0.9rem;
 }
 
+.meni a {
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.meni a:hover,
 .meni a.trenutna {
-  border-bottom: 2px solid var(--rumen);
+  border-bottom-color: var(--rumen);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px dashed var(--temno);
+  outline-offset: 4px;
+}
+
+.glava a:focus-visible,
+.pas-moder a:focus-visible {
+  outline-color: var(--rumen);
 }
 
 .pas {
@@ -59,7 +78,12 @@ body {
   background: var(--rumen);
 }
 
+h1, h2, h3 {
+  font-family: var(--naslovna);
+}
+
 h1, h2 {
+  overflow-wrap: break-word;
   font-weight: 400;
   text-transform: uppercase;
   line-height: 1.05;
@@ -314,6 +338,7 @@ h2 {
 }
 
 .noga {
+  border-top: 1px solid #e6e6e6;
   padding: 30px 8%;
   font-size: 0.85rem;
   text-align: center;
@@ -337,6 +362,14 @@ h2 {
 
   .pas {
     padding: 40px 6%;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
   }
 
   .izbire {
@@ -378,5 +411,11 @@ h2 {
     margin-top: 24px;
     width: 64px;
     height: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trak p {
+    animation: none;
   }
 }
